@@ -1,0 +1,4 @@
+ALTER TABLE users
+    ADD COLUMN company VARCHAR(160) NULL,
+    ADD COLUMN student_guardian BIT(1) NOT NULL DEFAULT b'0',
+    ADD COLUMN address VARCHAR(255) NULL;
